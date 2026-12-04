@@ -55,10 +55,4 @@ Me interesa especialmente el desarrollo de software, manejo de bases de datos, l
 
 ---
 
-<div align="center">
-
-### Gracias por visitar mi perfil 👨‍💻
-
-*Learning, building and improving every day.*
-
 </div>
